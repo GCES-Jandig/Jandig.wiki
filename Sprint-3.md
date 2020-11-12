@@ -1,1 +1,1 @@
-16/10 a 28/10
+![](images/sprint-planning-3.png)
