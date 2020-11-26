@@ -1,1 +1,1 @@
-nada por hora
+SOLID e Clean-Code
