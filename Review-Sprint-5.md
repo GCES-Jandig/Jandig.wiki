@@ -2,10 +2,9 @@
 
 |Data|Versão|Descrição|Autor|
 |---|---|---|---|
-| 12/11  | 1.0  | Criação da página e adição da tabela de sprint review  | Shayane Alcântara|
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
 
-# Review da Sprint 3
+# Review da Sprint 5
 
 ## Duração da sprint
 - Data de início: 13/11/2020
@@ -13,19 +12,22 @@
 
 | Issue | Título | Responsáveis | Dificuldade | Priorização | Status |
 |-|-|-|-|-|-|
-|[#342](https://github.com/memeLab/Jandig/issues/342)| 
-|[#343](https://github.com/memeLab/Jandig/issues/343)|
-|[#333](https://github.com/memeLab/Jandig/issues/333)|
-|[#346](https://github.com/memeLab/Jandig/issues/346)|
-|[#249](https://github.com/memeLab/Jandig/issues/249)|
-|[#278](https://github.com/memeLab/Jandig/issues/278)|
+|[#353](https://github.com/memeLab/Jandig/issues/353)| 
+|[#357](https://github.com/memeLab/Jandig/issues/357)|
+|[#356](https://github.com/memeLab/Jandig/issues/356)|
+|[#362](https://github.com/memeLab/Jandig/issues/362)|
+|[#354](https://github.com/memeLab/Jandig/issues/354)|
+||
+||
+|[#358](https://github.com/memeLab/Jandig/issues/358)|
+|[#360](https://github.com/memeLab/Jandig/issues/360)|
 
 ## Participantes
 * Victor Gomide
-* Matheus Blanco
 * Saleh Kader
 * Shayane Alcântara
 * Emanuel Barroso
+* Ivan Dobbin
 
 ## Pautas: 
 **Sprint Review**
