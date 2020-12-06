@@ -8,8 +8,8 @@
 # Review da Sprint 3
 
 ## Duração da sprint
-- Data de início: 16/10/2020
-- Data de término: 28/10/2020
+- Data de início: 13/11/2020
+- Data de término: 26/11/2020
 
 | Issue | Título | Responsáveis | Dificuldade | Priorização | Status |
 |-|-|-|-|-|-|
