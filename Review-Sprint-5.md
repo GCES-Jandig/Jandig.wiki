@@ -43,3 +43,36 @@
 - Victor e Shayane decidiram criar uma issue para resolver um problema grave encontrado enquanto trabalhavam na issue da escala;
 - Victor também deve trabalhar na construção de um Wiki bem documentada para a nossa apresentação final.
 
+## Descrições de Trabalhos Individuais de CleanCode/SOLID
+
+### Emanuel Holanda
+
+### Ivan Dobbin
+
+### Matheus Blanco
+#### Oportunidades de aplicação de CleanCode e SOLID no Jandig
+##### Edit_Object
+Uma oportunidade de refatoração do código do Jandig seguindo os preceitos de SOLID e CleanCode foi no método `edit_object`, presente no arquivo `users/views.py`. Como está no projeto atualmente, o método `edit_object` é utilizado pelo Jandig na edição dos objetos existentes na conta de um usuário. Apesar de não ser o tipo de código que estava repetido, nota-se ao olhar para o mesmo que não existe um mesmo método para a edição de marcadores, e a partir daí identifica-se uma oportunidade. Caso os criadores do Jandig implementassem a edição de marcadores num futuro próximo, ela acabaria sendo um código replicado, sendo sua única diferença em relação ao anterior os parâmetros da model passada. Dessa forma, a solução de SOLID encontrada foi a de criar um método base, a partir do `edit_object`, que poderia servir tanto para o método atual quanto para o futuro e possível método. Criou-se então o método `edit_elements`, que o qual poderia ser chamado pelos dois métodos e não precisaria sofrer nenhuma alteração em sua escrita para tal. Abaixo seguem prints de código demonstrando o antes e o depois:
+
+Antes
+![Antes](https://user-images.githubusercontent.com/37380789/100386080-2f357600-3003-11eb-8061-3fa5ef54a022.png) 
+
+Depois
+![Depois](https://user-images.githubusercontent.com/37380789/100386114-45dbcd00-3003-11eb-9e6b-da5f8cf848c4.png)
+
+##### Get_augmented e get_marker
+Uma outra oportunidade foi identificada em dois trechos de código que faziam a mesma função para duas models diferentes, iguais em sintaxe e funcionalidade. O `get_augmented` e o `get_marker` são dois métodos utilizados pela criação e edição de artworks para pegar os marcadores e objetos presentes no banco de dados, e na própria artwork no caso da edição. Entretanto, como pode ser visto no arquivo `users/views.py`, os dois trechos são iguais, fato que vai contra o princípio Don't Repeat Yourself (D.R.Y) de CleanCode, o qual fala sobre evitar a repetição de código o máximo possível. A solução encontrada foi criar um novo método base que pudesse ser chamado pelos dois métodos, a fim de reduzir a quantidade de código duplicado. Abaixo seguem prints do antes e depois do código.
+
+Antes:
+![Antes](https://user-images.githubusercontent.com/37380789/100386106-41171900-3003-11eb-90ac-b205b85d79e6.png)
+
+Depois:
+![Depois](https://user-images.githubusercontent.com/37380789/100386095-378db100-3003-11eb-8e4a-b3f894303453.png)
+
+#### Prints de antes e depois do código
+
+### Saleh Kader
+
+### Shayane Alcântara
+
+### Victor Gomide
