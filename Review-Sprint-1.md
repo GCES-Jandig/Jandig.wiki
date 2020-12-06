@@ -29,6 +29,7 @@
 * Saleh Kader
 * Shayane Alcântara
 * Emanuel Barroso
+* Ivan Dobbin
 
 ## Pautas: 
 **Sprint Review**
