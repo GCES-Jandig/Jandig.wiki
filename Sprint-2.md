@@ -1,1 +1,0 @@
-![](images/sprint-planning-2.png)
