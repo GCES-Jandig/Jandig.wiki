@@ -13,12 +13,12 @@
 
 | Issue | Título | Responsáveis | Dificuldade | Priorização | Status |
 |-|-|-|-|-|-|
-|[#342](https://github.com/memeLab/Jandig/issues/342)| 
-|[#343](https://github.com/memeLab/Jandig/issues/343)|
-|[#333](https://github.com/memeLab/Jandig/issues/333)|
-|[#346](https://github.com/memeLab/Jandig/issues/346)|
-|[#249](https://github.com/memeLab/Jandig/issues/249)|
-|[#278](https://github.com/memeLab/Jandig/issues/278)|
+|[#342](https://github.com/memeLab/Jandig/issues/342)| Delete request not working	|Ivan & Shayane	|Alta	|Alta	|Finalizada|
+|[#343](https://github.com/memeLab/Jandig/issues/343)|Edit and delete buttons are one above other, instead of side by side	|Ivan & Shayane	|Média	|Média	|Finalizada|
+|[#333](https://github.com/memeLab/Jandig/issues/333)|Create architecture document	|Emanuel & Victor	|Alta	|Média	|Finalizada|
+|[#346](https://github.com/memeLab/Jandig/issues/346)|Create high-fidelity prototype	|Emanuel & Victor	|Média	|Alta	|Dívida técnica|
+|[#249](https://github.com/memeLab/Jandig/issues/249)|Simplify marker upload	|Blanco & Saleh	|Alta	|Alta	|Dívida técnica|
+|[#278](https://github.com/memeLab/Jandig/issues/278)|Inform users about marker transparency	|Blanco & Saleh	|Baixa	|Baixa	|Finalizada|
 
 ## Participantes
 * Victor Gomide
