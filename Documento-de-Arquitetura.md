@@ -39,7 +39,7 @@ In order to explain Jandig ARte's architecture from different points of views, h
 
 Project's main programming language is Python, through Django framework. Django uses an exclusive architecture called **MTV (Model-Template-View)**, in which **Model** represents the data layer, **Template** represents user's interface and **View** acts as an intermediary layer between them:
 
-![](images/mtv-architecture-diagram.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/mtv-architecture-diagram.png)
 
 Jandig ARte is a **Progressive Web App (PWA)**, which means it is an web app that has a similar use to a native mobile app. It uses **PostgreSQL** as database.
 
@@ -61,7 +61,7 @@ Jandig was created for providing a low-cost and easy-to-use augmented reality ex
 
 The diagram below shows how account access and management is done, with users and system as actors. Please note that Visitor is an user that hasn't log in the app.
 
-![](images/use-case-diagram-user.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-user.png)
 
 
 ### Artist Role
@@ -69,14 +69,14 @@ The diagram below shows how account access and management is done, with users an
 The following diagram shows the application's features focused on the Artist's role.
 
 
-![](images/use-case-diagram-artist.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-artist.png)
 
 
 ### Other Features
 
 Below are shown some other interesting features from Jandig ARte:
 
-![](images/use-case-diagram-features.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-features.png)
 
 
 ## Logical View
@@ -84,22 +84,22 @@ Below are shown some other interesting features from Jandig ARte:
 
 Since the software is Django-based, it contains projects, apps and layers. in Jandig ARte case, we have two main apps: "core" and "users".
  
-![](images/package-diagram-logical-view.png)    
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/package-diagram-logical-view.png)    
  
  
 ### Architecturally Significant Design Packages
 
 #### "Profile" Class Diagram
-![](images/class-diagram-profile.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-profile.png)
 
 #### "Marker" Class Diagram
-![](images/class-diagram-marker.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-marker.png)
 
 #### "Artwork" Class Diagram
-![](images/class-diagram-artwork.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-artwork.png)
 
 #### "Object" Class Diagram
-![](images/class-diagram-object.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-object.png)
 
 #### "Exhibit" Class Diagram
-![](images/class-diagram-exhibit.png)
+![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-exhibit.png)
