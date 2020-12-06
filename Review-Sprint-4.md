@@ -25,6 +25,7 @@
 * Saleh Kader
 * Shayane Alcântara
 * Emanuel Barroso
+* Ivan Dobbin
 
 ## Pautas: 
 - Conversa rápida sobre issue do Emanuel
