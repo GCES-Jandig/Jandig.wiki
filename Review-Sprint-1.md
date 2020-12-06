@@ -4,10 +4,11 @@
 |---|---|---|---|
 | 06/10  | 1.0  | Criação da página e adição da tabela de sprint review  | Victor Gomide  |
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
+|06/12|1.2| Adicionando data de duração e removendo tabela duplicada| Matheus Blanco|
 
 # Review da Sprint 1
 
-## Início do projeto
+## Duração da sprint
 - Data de início: 21/09/2020
 - Data de término: 05/10/2020
 
@@ -68,5 +69,3 @@
 - Blanco sugeriu uma issue existente, referente à pesquisa de exibições por nome no app;
 - Olhamos juntos algumas issues sugeridas pelos meta-coaches na nossa conversa via Teams;
 - Optamos por pegar menos issues nessa Sprint devido ao tempo reduzido (apenas 10 dias, para que nos adaptemos ao fluxo da disciplina).
-
-![](images/sprint-planning-1.png)
