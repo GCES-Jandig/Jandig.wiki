@@ -1,1 +1,0 @@
-SOLID e Clean-Code
