@@ -7,6 +7,10 @@
 
 # Review da Sprint 1
 
+## Início do projeto
+- Data de início: 21/09/2020
+- Data de término: 05/10/2020
+
 | Issue | Título | Responsáveis | Dificuldade | Priorização | Status |
 |-|-|-|-|-|-|
 |[#319](https://github.com/memeLab/Jandig/issues/319) |MP4 video proportions breaking create artwork |Saleh & Ivan |Média | Alta	|Finalizada  | 
