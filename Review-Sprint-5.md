@@ -47,6 +47,7 @@
 ## Descrições de Trabalhos Individuais de CleanCode/SOLID
 
 ### Emanuel Holanda
+![foto antes da mudança na model](https://user-images.githubusercontent.com/31634620/101412939-317cb780-38c2-11eb-9542-ea66f09199f1.png)
 
 ### Ivan Dobbin
 
