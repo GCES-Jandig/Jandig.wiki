@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |---|---|---|---|
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
+| 07/12  | 1.2  | Detalhamento sobre a parte de refatoração do Saleh Kader  | Saleh Kader |
 
 # Review da Sprint 5
 
@@ -18,7 +19,7 @@
 |[#362](https://github.com/memeLab/Jandig/issues/362)|[Clean Code] Remove "community2.jinja2" file	|Victor	|Baixa	|Baixa	|Finalizada|
 |[#354](https://github.com/memeLab/Jandig/issues/354)|[Clean Code] Remove Artwork2 class	|Shayane	|Média	|Baixa	|Finalizada|
 ||[SOLID & Clean Code] Refactor artwork-create jinja2 template	|Shayane	|Média	|Baixa	|Dívida técnica|
-||[SOLID & Clean Code] Refactor recover password method	|Saleh	|Média	|Baixa	|Finalizada|
+|[#365](https://github.com/memeLab/Jandig/issues/365)|[SOLID & Clean Code] Refactor recover password method	|Saleh	|Média	|Baixa	|Finalizada|
 |[#358](https://github.com/memeLab/Jandig/issues/358)|[SOLID & Clean Code] item-list	|Ivan	|Média	|Baixa	|Finalizada|
 |[#360](https://github.com/memeLab/Jandig/issues/360)|[SOLID & Clean Code] refact delete content	|Ivan	|Média	|Baixa	|Dívida técnica|
 
@@ -72,6 +73,28 @@ Depois:
 #### Prints de antes e depois do código
 
 ### Saleh Kader
+A oportunidade de refatoração foi feita analisando o método recover_password dentro do projeto.
+Esse super método tinha como finalidade renderizar a página de recuperação de senha, gerar uma hash de recuperação de senha,
+enviá-la para o usuário por email e buscar e tratar qual usuário é responsável pela ação de recuperação da senha.
+
+Antes:
+![Antes](https://i.ibb.co/28J3gj2/Saleh-Antes-Clean-Recover-password.png)
+
+Para a refatoração, foi utilizados princípios de TDD, onde antes de qualquer modificação no código, foram escritos testes unitários para garantir que as modificações feitas não alterassem o comportamento padrão do método ou do projeto.
+
+Teste:
+![Testes](https://i.ibb.co/SPqbKpv/Saleh-depois-testes-recover-password.png)
+
+Após isso, buscando adequar o projeto aos princípios do Clean Code e do SOLID, foi iniciado a etapa de refatoração do código, seguindo os seguintes passos:
+* Primeiro o método recover_password teve o nome de suas variáveis alteradas, para melhor documentação do código;
+* Logo em seguida, o super método foi separado em método menores com responsabilidades únicas;
+* Por fim, foram criadas classes que abrigariam os métodos menores em seu corpo, adequando cada método a única responsabilidade da classe;
+
+Apesar da refatoração, o método ainda não é o ideal, tendo em seu corpo variáveis "globais" que prejudicam a legibilidade do código e sua segurança. A remoção dessas variáveis, compreenderia uma etapa de refatoração muito além da atividade solicitada e por isso não foi feita.
+Porém, os modificações já melhoraram a legibilidade do método, facilitando em uma manutenção futura.
+
+Depois:
+![Depois](https://i.ibb.co/PxGStxC/SOLID.png)
 
 ### Shayane Alcântara
 
