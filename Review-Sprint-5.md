@@ -12,7 +12,7 @@
 
 | Issue | Título | Responsáveis | Dificuldade | Priorização | Status |
 |-|-|-|-|-|-|
-|[#353](https://github.com/memeLab/Jandig/issues/353)| [Clean Code] Structure "core" and "users" apps semantically	|Emanuel & Blanco	|Alta	|Baixa	|Dívida técnica|
+|[#353](https://github.com/memeLab/Jandig/issues/353)| [Clean Code] Structure "core" and "users" apps semantically	|Saleh , Ivan,Emanuel & Blanco	|Alta	|Baixa	|Dívida técnica|
 |[#357](https://github.com/memeLab/Jandig/issues/357)|[SOLID & Clean Code] Redução de código get_marker e get_augmented	|Blanco	|Média	|Baixa	|Finalizada|
 |[#356](https://github.com/memeLab/Jandig/issues/356)|[SOLID & Clean Code] Abstração edit object	|Blanco	|Média	|Baixa	|Finalizada|
 |[#362](https://github.com/memeLab/Jandig/issues/362)|[Clean Code] Remove "community2.jinja2" file	|Victor	|Baixa	|Baixa	|Finalizada|
