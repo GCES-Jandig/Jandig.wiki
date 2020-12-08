@@ -27,18 +27,9 @@
 * Emanuel Barroso
 * Ivan Dobbin
 
-## Pautas: 
-- Conversa rápida sobre issue do Emanuel
-- Adaptação do Roadmap ao cronograma da disciplina
-- 5ª Sprint Planning
-
-### Ata
-- Conversamos se deveríamos continuar com a issue das capturas de tela, considerando os avanços que o Emanuel teve;
-- Emanuel não sabe dizer se as dificuldades são pessoais ou da ferramenta escolhida;
-- Blanco e Saleh tiveram um problema similar ao explicado pelo Emanuel, de importação no Jinja;
-- De acordo com Emanuel, os principais avanços na issue foram descobrir que ela é possível de ser implementada (há algum tempo atrás não era) e ideias de meios para se fazer isso;
-- Victor sugeriu que não tratemos a issue como iniciada, mas sim como pré-iniciada. Emanuel fez alguns estudos e pesquisas, testou algumas ferramentas, mas não tentou implementar a issue de fato, e o time concordou;
-- Emanuel irá comentar na issue explicando o que pôde concluir dos seus estudos, de modo a ser útil para quem tente implementá-la no futuro;
+## Ata: 
+### Relatos da Sprint Review
+- Durante a sprint passada, Emanuel encontrou uma issue de interesse dos metacoaches, a de tirar um screenshot da câmera da exibição. Ele então tentou resolver a issue, entretanto encontrou dificuldades com a implementação da mesma. Na reunião conversamos se deveríamos continuar com a issue das capturas de tela, considerando os avanços que o Emanuel teve, ele não soube dizer se as dificuldades são pessoais ou da ferramenta escolhida. Um dos problemas relatados foi o de importação de scripts no jinja, o qual foi compartilhado por Matheus e Saleh, em sua issue de simplificação de marcador. De acordo com Emanuel, os principais avanços na issue foram descobrir que ela é possível de ser implementada (há algum tempo atrás não era) e ideias de meios para se fazer isso. Victor sugeriu que não tratemos a issue como iniciada, mas sim como pré-iniciada. Emanuel fez alguns estudos e pesquisas, testou algumas ferramentas, mas não tentou implementar a issue de fato, e o time concordou. Ele irá comentar na issue explicando o que pôde concluir dos seus estudos, de modo a ser útil para quem tente implementá-la no futuro;
 
 - Victor levantou alguns insights a serem considerados na adaptação do Roadmap:
 1. É obrigatório para os professores que a próxima Sprint seja focada em Clean Code e/ou SOLID;
@@ -48,6 +39,11 @@
 5. Nas próximas semanas teremos um trabalho individual em GCES, o que irá reduzir nosso tempo disponível;
 6. Precisamos criar alguma issue que melhore a usabilidade do app (com base no Protótipo de Alta Fidelidade).
 
-- Dotado dessas informações, o time adaptou o Roadmap no Miro;
-- Definimos a data de fechamento da última Sprint como 06/12/2020, de modo a termos tempo para elaborar a apresentação final;
-- Com o Roadmap concluído, só precisamos definir a dificuldade e prioridade das issues, e então atribuí-las aos membros do time.
+- Dotado dessas informações, o time adaptou o Roadmap no Miro e definimos a data de fechamento da última Sprint como 06/12/2020, de modo a termos tempo para elaborar a apresentação final. Com o Roadmap concluído, só precisamos definir a dificuldade e prioridade das issues, e então atribuí-las aos membros do time.
+
+Sobre as issues, as duplas mudaram um pouco e o time tentou uma mecânica de cada pessoa ter uma ou duas duplas diferentes. Sendo assim, de acordo com as issues:
+- Matheus e Ivan fizeram as alterações finais no protótipo e adicionaram todas as páginas pendentes. O mesmo ainda não foi aceito pelos metacoaches que requisitaram mudanças a serem feitas.
+- Matheus e Saleh continuaram na issue de simplificação de marcador e conseguiram avançar a ponto de entender o real problema da issue. Entretanto, não conseguiram terminar a mesma pois descobriram que o problema persistia na biblioteca de criação de marcadores AR de um dos metacoaches, o que dificultou o trabalho.
+- Ivan e Shayane fizeram a issue de bloquear a edição de marcadores e objetos que estão sendo utilizados e a concluíram.
+- Emanuel e Saleh finalizaram a issue de arrumar o link que levaria ao download de um Objeto da plataforma.
+- E Victor e Shayane finalizaram a issue de arrumar os valores de escala na criação de um objeto.
