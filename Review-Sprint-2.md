@@ -27,31 +27,16 @@
 * Emanuel Barroso
 * Ivan Dobbin
 
-## Pautas: 
-**Sprint Review**
-- Como foi a semana?
-- Conseguiram finalizar todas as issues as quais estavam atribuídos?
-- Quais foram as dificuldades encontradas?
-- Se não finalizou alguma, pretende continuar trabalhando nela na próxima Sprint?
-
-**Sprint Planning**
-- Alguma issue existente te chamou a atenção?
-- Tem ideia de alguma nova issue que é importante?
-- Encontrou algum bug no sistema que precisa ser corrigido?
-
+## Ata: 
 ### Relatos da Sprint Review
-
-### Sprint Planning
-- Tivemos uma discussão sobre a importância do Roadmap para o planejamento a curto e longo prazo, e sobre como podemos implementá-lo;
-- Saleh sugeriu, e o time concordou, que:
+- Durante a reunião tivemos uma discussão sobre a importância do Roadmap para o planejamento a curto e longo prazo, e sobre como podemos implementá-lo. Como sugestão de avanço neste sentido Saleh comentou que:
 1. Solicitemos aos meta-coaches que criem um esboço de Roadmap para nós;
 2. Criemos um template de Roadmap no Miro, para que possamos elaborá-lo em tempo real;
 3. Usemos o Roadmap enviado pelos metacoaches para montar o nosso próprio.
-- Também discutimos sobre dias e horários das nossas reuniões;
+- Também discutimos sobre dias e horários das nossas reuniões, e decidimos que na semana seguinte realizariamos a weekly segunda-feira a noite pois os professores pretendem usar todo o horário da aula. Entretanto, a partir da semana seguinte, tentariamos realizá-las sempre no horário da aula, e, caso não seja possível, na noite seguinte à aula.
 
-**Decidimos que**:
-- Na próxima semana, nossa Weekly ocorrerá na segunda-feira (19/10) às 21h, pois os professores pretendem usar todo o horário da aula;
-- A partir de então, tentaremos realizá-las sempre no horário da aula, e, caso não seja possível, na noite seguinte à aula.
-- Para a dupla **Ivan e Shayane**, separamos as issues que surgiram após o fechamento da issue que pegaram na Sprint anterior (Video edit, preview and delete buttons not showing.);
-- Para **Emanuel e Victor**, separamos as dívidas técnicas das Sprints anteriores;
-- Já **Blanco e Saleh** escolheram issues existentes que pareciam uma prioridade.
+- Algumas duplas foram mudadas durante a sprint, entretanto outras continuaram as mesmas. Victor e Emanuel pegaram a sugestão do Ivan de se fazer o protótipo de alta fidelidade e trabalharam nesta issue. Por ser uma issue extensa e que necessita da aprovação total dos meta coaches, não foi terminada, entretanto algumas páginas foram mandadas para review. Eles continuarão com essa dívida técnica para a sprint seguinte. 
+
+- Ivan e Shayane pegaram a issue de botões de edição e preview de artworks não estarem funcionando. Foi uma das issues pedidas pelos metacoaches. Completaram a issue e relataram problemas de horários por provas e trabalhos de matérias. Para a sprint seguinte, separamos as issues que surgiram após o fechamento da issue que pegaram na Sprint anterior (Video edit, preview and delete buttons not showing).
+
+- Matheus e Saleh finalizaram as issues de slug input (issue requisitada pelos metacoaches) e a issue de filtro de exibições. Relataram dificuldades com trabalhos da faculdade e estágios. Para a próxima sprint escolheram issues existentes que pareciam uma prioridade, como a issue de simplificação de marcador.
