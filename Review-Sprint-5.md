@@ -5,6 +5,7 @@
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
 | 07/12  | 1.2  | Detalhamento sobre a parte de refatoração do Saleh Kader  | Saleh Kader |
 | 07/12  | 1.3  | Adição das justificativas e partes do código alteradas    | Shayane Alcântara |
+| 08/12  | 1.4  | Adição das justificativas e partes do código alteradas nas issues de clean e solid    | Ivan Dobbin |
 
 # Review da Sprint 5
 
@@ -70,6 +71,22 @@ O grosso do tempo das duas semanas contudo  foi gasto na issue de  migrar models
 
 
 ### Ivan Dobbin
+#### item-list
+Por causa de outras issues acabei olhando este código muitas vezes e percebi a dificuldade de entender o que estava acontecendo. Sendo assim
+tentei seguir os princípios de clean clode ao criar variáveis jinja2 que contêm nomes explicativos, para que o leitor consiga compreender o que fazem as diferentes partes do código que será mostrado nas imagens logo abaixo. Utilizei também de comentários para indicar pro leitor a região da declaração das variavéis.
+#### Before
+![Ivan_BeforeClean_itemlist](https://user-images.githubusercontent.com/42387797/100386322-cd294080-3003-11eb-9f94-c5fd58ab6245.png)
+#### After
+![Ivan_AfterClean_itemlist](https://user-images.githubusercontent.com/42387797/100386338-d4504e80-3003-11eb-99af-0a9870faa9c1.png)
+Perceba que no after após a declaração de variáveis, ficou muito mais fácil saber o que está acontecendo em cada parte.
+
+#### refact delete content
+Nesta issue a ideia era seguir o principio da responsabilidade única do solid. Percebi que havia apenas um delete content para usuários normais e para moderadores, e isto fazia com que a quantidade de ifs crescesse. Assim decidi que seria melhor a separação em 2 métodos diferentes. 
+#### Before
+![Ivan_BeforeSolid_deleteContent](https://user-images.githubusercontent.com/42387797/100386247-9a7f4800-3003-11eb-867c-9463b911da26.png)
+#### After
+![Ivan_AfterSolid_deletContent](https://user-images.githubusercontent.com/42387797/100386258-a1a65600-3003-11eb-9c04-a0b98727c221.png)
+
 
 ### Matheus Blanco
 #### Edit_Object
