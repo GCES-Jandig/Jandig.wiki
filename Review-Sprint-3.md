@@ -28,20 +28,12 @@
 * Emanuel Barroso
 * Ivan Dobbin
 
-## Pautas: 
-**Sprint Review**
-- Como foi a semana?
-- Conseguiram finalizar todas as issues as quais estavam atribuídos?
-- Quais foram as dificuldades encontradas?
-- Se não finalizou alguma, pretende continuar trabalhando nela na próxima Sprint?
-
-**Sprint Planning**
-- Alguma issue existente te chamou a atenção?
-- Tem ideia de alguma nova issue que é importante?
-- Encontrou algum bug no sistema que precisa ser corrigido?
-
+## Ata: 
 ### Relatos da Sprint Review
+- Para essa sprint as duplas continuaram as mesmas da sprint passada. Por termos nos acostumado mais com as datas de começo e fim das sprints, a equipe pode pegar mais issues e issues mais complicadas. Ao final dessa sprint obtivemos duas dívidas técnicas, sendo uma na criação do protótipo de alta fidelidade e a outra na issue de simplificação de upload de marcador, que demonstrou ser de alta dificuldade (inclusive pelos metacoaches que não obtiveram sucesso com tal). 
 
+- Emanuel e Victor ficaram com a finalização da Issue de documento de arquitetura, o qual sofreu algumas alterações de acordo com os feedbacks enviados pelos metacoaches. A issue foi finalizadas. Em relação à issue de protótipo, conseguiram avançar mais e criaram mais algumas páginas e a identidade visual geral da nova proposta de aplicativo. Relataram dificuldades com horários, já que os mesmos possuíam horários livres muito diferentes, fato que dificultou o trabalho e permitiu o pareamento apenas em poucos dias.
 
+- Ivan e Shayane pegaram issues relativas ao trabalho da sprint anterior. Os botões de edit e delete estavam configurados de maneira a não aparecerem da maneira esperada, lado a lado, e ao invés estavam um em cima do outro. Essa foi uma issue notada pela equipe. Também trabalharam na issue de arrumar o request de deleção de um objeto, marcador ou artwork, onde os mesmos não estavam sendo apagados quando se apertava o botão apropriado. Outra issue notada pela equipe. Tiveram dificuldades de tempo por conta de atividades de outras matérias.
 
-### Sprint Planning
+- Matheus e Saleh pegaram a issue de simplificação de upload de marcador, uma issue que foi pedida pelos metacoaches, que possuia um alto nível de dificuldade. Os dois tentaram durante as semanas resolver a issue, mas não obtiveram resultado, por conta de dificuldades de entendimento de como o upload estava sendo feito agora e vários erros no código. A issue acabou ficando como dívida técnica. A outra issue, de informar sobre a transparência de marcador foi concluída, por ser uma issue mais tranquila.
