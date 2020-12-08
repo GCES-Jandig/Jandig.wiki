@@ -6,3 +6,4 @@
   * [Review Sprint 3](https://github.com/GCES-Jandig/Jandig/wiki/Review-Sprint-3)
   * [Review Sprint 4](https://github.com/GCES-Jandig/Jandig/wiki/Review-Sprint-4)
   * [Review Sprint 5](https://github.com/GCES-Jandig/Jandig/wiki/Review-Sprint-5)
+  * [Review Sprint 6](https://github.com/GCES-Jandig/Jandig/wiki/Review-Sprint-6)
