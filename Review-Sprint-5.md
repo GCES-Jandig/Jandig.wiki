@@ -63,7 +63,7 @@ colocar foto  da refatoração do método delete .
 
 Além da classe objeto as classes marcador, Marker, Artwrok , Obra támbem foram refatoradas , contudo com menores impactos.
 
-A retirada dos metodos das models gerou tres novas classes calcula object, calculate objeto; calculate marker, calcula marcador ,e caculate artwork , calcula obra,  só para exemplificar segue abaixo calcula obra.
+A retirada dos metodos das models gerou tres novas classes calcObject, calcobjeto; calcmarker, calcmarcador ,e calcartwork , calcula obra,  só para exemplificar segue abaixo calcobjeto.
  
  colocar  foto do calculate object.  
 O grosso do tempo das duas semanas contudo  foi gasto na issue de  migrar models de aplicativo que  nesta tentativa tentativa não teve êxito.
