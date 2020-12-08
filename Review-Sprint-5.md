@@ -54,6 +54,7 @@ como podemos perceber a classe ficou bastante inchada devido aos método de list
 ![foto do antes da refatoração na view parte de clean code](https://user-images.githubusercontent.com/31634620/101414190-64c04600-38c4-11eb-87bd-5ae72aa9ee8a.png).
 
 No entanto só tirar os métodos da  model e diminuir com isso suas responsabilidades não basta para que o código não piore em  aspecto de desempenho e mesmo em aspecto de limpeza foi preciso refatorar o método  acima , de modo a diminuir a  cadeia de if e else, um dos princípios do clean code pois , além de facilitar a leitura  facilita também os testes de futuras modificações no código. 
+Outras mudanças também foram implementadas no código mas são menos proeminentes como a a mudança dos imports para cima do arquivo consegui-se retirar muitos dos imports de dentro dos  métodos ,mas não todos já que muitos vezes essa estratégia e utilizada para se fugir da dependencia circular. Outra coisa que tentou-se foi passar  uma variável para Entry.objects.filter(String=self) no sentido de  não repetir códigos , contudo este método requer a passagem de strings diretamente como primeiro argumento causando a replicação de código.  
    ![foto depois das mudanças da classe objeto ](https://user-images.githubusercontent.com/31634620/101415458-b8cc2a00-38c6-11eb-8b21-397b3e540f58.png)
 Foto depois da aplicação do solid.  
 
