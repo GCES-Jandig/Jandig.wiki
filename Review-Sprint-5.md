@@ -63,6 +63,8 @@ colocar foto  da refatoração do método delete .
 Além da classe objeto as classes marcador, Marker, Artwrok , Obra támbem foram refatoradas , contudo com menores impactos.
 O grosso do tempo das duas semanas contudo  foi gasto na issue de  migrar models de aplicativo que  nesta tentativa tentativa não teve êxito.
 
+### Ivan Dobbin
+
 ### Matheus Blanco
 #### Edit_Object
 Uma oportunidade de refatoração do código do Jandig seguindo os preceitos de SOLID e CleanCode foi no método `edit_object`, presente no arquivo `users/views.py`. Como está no projeto atualmente, o método `edit_object` é utilizado pelo Jandig na edição dos objetos existentes na conta de um usuário. Apesar de não ser o tipo de código que estava repetido, nota-se ao olhar para o mesmo que não existe um mesmo método para a edição de marcadores, e a partir daí identifica-se uma oportunidade. Caso os criadores do Jandig implementassem a edição de marcadores num futuro próximo, ela acabaria sendo um código replicado, sendo sua única diferença em relação ao anterior os parâmetros da model passada. Dessa forma, a solução de SOLID encontrada foi a de criar um método base, a partir do `edit_object`, que poderia servir tanto para o método atual quanto para o futuro e possível método. Criou-se então o método `edit_elements`, que o qual poderia ser chamado pelos dois métodos e não precisaria sofrer nenhuma alteração em sua escrita para tal. Abaixo seguem prints de código demonstrando o antes e o depois:
