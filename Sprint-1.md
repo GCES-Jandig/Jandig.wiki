@@ -39,9 +39,12 @@
 
 Nessa sprint foram passadas uma média de 2 issues por dupla (Victor + Emanuel, Matheus + Shayane, Ivan + Saleh). Durante a sprint, o time teve um foco maior em issues de documentação e em entendimento da estrutura do projeto. 
 
-#### Review
+#### Desenvolvimento
 - Victor Gomide e Emanuel Barroso fizeram contribuições pequenas e estudos da arquitetura e do código durante a sprint, porém só de fato parearam e montaram o documento de arquitetura no domingo 04/10. Conseguiram acabar e realizaram o pull request da primeira versão estável, completando a Issue. Em relação a Issue do Readme, vai ser finalizada durante o dia 05/10, ainda sendo parte da sprint. Relataram que conseguirão completar todas as issues, entretanto, tiveram dificuldades em gerenciamento de tempo e no entendimento do código, pelo fato do mesmo ter sido feito por um time diferente do time da matéria.
 
 - Matheus Blanco e Shayane Alcântara relataram que não conseguiram parear muito, e acabaram trabalhando mais separadamente, de maneira que a Shayane contribuiu mais para o Documento de Visão e o Matheus contribuiu mais para o Manual. Finalizaram todos as issues, mandaram os pull requests e os mesmos estão na etapa de review. Tiveram algumas dificuldades técnica com o framework Sphynx (para documentação) e abriram um comentário sobre um erro encontrado, entretanto ainda não obtiveram resposta. Por fim, têm dúvidas se o Documento de Visão deve ser colocado na Wiki do projeto no GitHub ou em outro lugar (mesma dúvida quanto ao Documento de Arquitetura).
 
 - Ivan Dobbin e Saleh Kader finalizaram as duas issues alocadas, mas enfrentaram uma confusão com a issue de linkar, descobriram que já existia um link escondido e que para seu total funcionamento só faltava deixá-lo mais explícito. Sendo assim finalizaram os pull requests e estão em fase de revisão. Pensaram também em criar uma nova issue para resolver problemas na tradução do app. No geral não enfrentaram novas dificuldades. 
+
+#### Review
+Todas as issues, menos a de documento de arquitetura, foram finalizadas.
