@@ -41,7 +41,7 @@
 - Victor também deve trabalhar na construção de um Wiki bem documentada para a nossa apresentação final.
 
 
-#### Desenvolvimento
+#### Descrição
 - Victor & Shayane começaram com a issue planejada para a Sprint (“Index Error after user inserts scale value with a comma”), a qual se mostrou mais complicada do que parecia. A dupla pensou em diferentes implementações possíveis, priorizaram, tentaram algumas mas não conseguiram ir longe, portanto, decidiram pegar uma outra issue sugerida pelo metacoach (“Creating exhibit with repeated name crashes the frontend.”).
    - Tiveram uma experiência parecida: muito esforço, pesquisa e tentativas frustradas. Sendo assim, não concluíram nenhuma das issues no fim. 
 Acreditam que, se tivessem um conhecimento prévio maior, conseguiriam resolver facilmente.
