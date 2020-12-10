@@ -40,10 +40,13 @@
 - Também discutimos sobre dias e horários das nossas reuniões, e decidimos que na semana seguinte realizariamos a weekly segunda-feira a noite pois os professores pretendem usar todo o horário da aula. Entretanto, a partir da semana seguinte, tentariamos realizá-las sempre no horário da aula, e, caso não seja possível, na noite seguinte à aula.
 - Algumas duplas foram mudadas para a sprint, entretanto outras continuaram as mesmas. 
 
-#### Review
+#### Desenvolvimento
 
 - Victor e Emanuel pegaram a sugestão do Ivan de se fazer o protótipo de alta fidelidade e trabalharam nesta issue. Por ser uma issue extensa e que necessita da aprovação total dos meta coaches, não foi terminada, entretanto algumas páginas foram mandadas para review. Eles continuarão com essa dívida técnica para a sprint seguinte. 
 
 - Ivan e Shayane pegaram a issue de botões de edição e preview de artworks não estarem funcionando. Foi uma das issues pedidas pelos metacoaches. Completaram a issue e relataram problemas de horários por provas e trabalhos de matérias. Para a sprint seguinte, separamos as issues que surgiram após o fechamento da issue que pegaram na Sprint anterior (Video edit, preview and delete buttons not showing).
 
 - Matheus e Saleh finalizaram as issues de slug input (issue requisitada pelos metacoaches) e a issue de filtro de exibições. Relataram dificuldades com trabalhos da faculdade e estágios. Para a próxima sprint escolheram issues existentes que pareciam uma prioridade, como a issue de simplificação de marcador.
+
+#### Review
+Todas as issues foram finalizadas, com exceção da issue de criação de protótipo de alta fidelidade.
