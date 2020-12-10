@@ -6,7 +6,6 @@
   * [Resultados da nossa contribuição](https://github.com/GCES-Jandig/Jandig/wiki/Resultados-da-nossa-contribui%C3%A7%C3%A3o)
   * [Roadmap](https://github.com/GCES-Jandig/Jandig/wiki/Roadmap)
 ---
-  **Documentações de Sprint:**
   * [Sprint 0](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-0)
   * [Sprint 1](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-1)
   * [Sprint 2](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-2)
