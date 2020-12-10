@@ -1,4 +1,4 @@
-## Histórico de revisão
+# Histórico de revisão
 |Data|Versão|Descrição|Autor|
 |---|---|---|---|
 | 06/12  | 1.0  | Criação da página  | Matheus Blanco |
