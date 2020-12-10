@@ -4,6 +4,7 @@
   * [Guia de contribuição](https://github.com/GCES-Jandig/Jandig/wiki/Guia-de-contribui%C3%A7%C3%A3o)
   * [Quadro de disponibilidade](https://github.com/GCES-Jandig/Jandig/wiki/Quadro-de-Disponibilidade)
   * [Resultados da nossa contribuição](https://github.com/GCES-Jandig/Jandig/wiki/Resultados-da-nossa-contribui%C3%A7%C3%A3o)
+  * [Roadmap](https://github.com/GCES-Jandig/Jandig/wiki/Roadmap)
   * [Sprint 1](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-1)
   * [Sprint 2](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-2)
   * [Sprint 3](https://github.com/GCES-Jandig/Jandig/wiki/Sprint-3)
