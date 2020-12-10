@@ -10,8 +10,8 @@ No total o time trabalhou em 29 issues, sendo 9 voltadas a CleanCode e SOLID. 27
 
 ## Métricas coletadas do github
 
-**- Quantidade de Issues Abertas: 29;**
-**- Quantidade Pull Requests Abertos: 27;**
-**- Quantidade de Commits gerados: 192;**
-**- Quantidade de linhas de código impactadas: 2.294.**
+- **Quantidade de Issues Abertas: 29;**
+- **Quantidade Pull Requests Abertos: 27;**
+- **Quantidade de Commits gerados: 192;**
+- **Quantidade de linhas de código impactadas: 2.294.**
 
