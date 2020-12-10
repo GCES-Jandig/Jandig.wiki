@@ -44,9 +44,9 @@
 Das 9 issues escolhidas pela equipe, 3 delas ficaram como dívida técnica, não foram finalizadas em termos de funcionamento. Apesar de não ser necessário as issues serem aceitas e merjadas, criamos pull requests no repositório principal. Nenhum foi aceito, no entanto.
 
 
-## Pelo fato de ter sido uma sprint mais individual, cada membro do grupo relatou seu progresso com suas issues de CleanCode e SOLID nos textos abaixo:
 
-### Descrições de Trabalhos Individuais de CleanCode/SOLID
+## Descrições de Trabalhos Individuais de CleanCode/SOLID
+Pelo fato de ter sido uma sprint mais individual, cada membro do grupo relatou seu progresso com suas issues de CleanCode e SOLID nos textos abaixo:
 
 ### Emanuel Holanda
 ![foto antes da mudança na model](https://user-images.githubusercontent.com/31634620/101412939-317cb780-38c2-11eb-9542-ea66f09199f1.png)
