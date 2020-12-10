@@ -1,5 +1,12 @@
 # Impactos do time
 
+## Histórico de revisão
+|Data|Versão|Descrição|Autor|
+|---|---|---|---|
+| 10/12  | 1.0  | Criação da página  | Matheus Blanco |
+
+## Introdução
+
 No fim do semestre de trabalho, pudemos coletar algumas informações e métricas sobre o impacto de nossas contribuições para o Jandig. Iremos listá-las nesta página.
 
 ## Quantidade de issues entregues x Quantidade de issues planejadas
