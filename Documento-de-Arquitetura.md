@@ -1,4 +1,7 @@
-# Software Architecture Document (SAD)
+#Aviso prévio
+
+Este e outros documentos foram criados em inglês para estarem em conformidade com os padrões e os pedidos dos metacoaches e do repositório original.
+
 ## Introduction 
 
 This document provides a complete architectural overview of the Jandig ARte project. In it, you’ll find the goals and constraints of architecture, the use-case view, the logical view, among others.
