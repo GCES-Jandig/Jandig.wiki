@@ -23,9 +23,11 @@ O Jandig foi originalmente criado pela organização [memeLab](https://github.co
 
 O time de contribuidores temporários do Jandig é formado por alunos da Univesidade de Brasília, Campus Gama, da matéria de Gerência de Configuração e Evolução de Software pelo semestre de 2020.1, ministrada pelos professores Renato Coral e Carla Rocha. São eles:
 
-* [Emanuel Holanda Barroso](https://github.com/manuengsf)
-* [Ivan Diniz Dobbin](https://github.com/darmsDD)
-* [Matheus Salles Blanco](https://github.com/MatheusBlanco)
-* [Saleh Nazih Abdel Kader](https://github.com/devsalula)
-* [Shayane Liebe Alcântara](https://github.com/shayanealcantara)
-* [Victor Alves Gomide](https://github.com/victoralvesgomide)
+|Nome|Github|Matrícula|
+|-|-|-|
+|Emanuel Holando Barroso|[@manuengsf](https://github.com/manuengsf)|13/0025291|
+|Ivan Diniz Dobbin|[@darmsDD](https://github.com/darmsDD)|17/0013278|
+|Matheus Salles Blanco|[@MatheusBlanco](https://github.com/MatheusBlanco)|16/0138400|
+|Saleh Nazih Abdel Kader|[@devsalula](https://github.com/devsalula)|16/0144485|
+|Shayane Liebe Alcântara|[@shayanealcantara](https://github.com/shayanealcantara)|16/0144949|
+|Victor Alves Gomide|[victoralvesgomide](https://github.com/victoralvesgomide)|15/0150741|
