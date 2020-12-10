@@ -46,7 +46,7 @@
 
 - Dotado dessas informações, o time adaptou o Roadmap no Miro e definimos a data de fechamento da última Sprint como 06/12/2020, de modo a termos tempo para elaborar a apresentação final. Com o Roadmap concluído, só precisamos definir a dificuldade e prioridade das issues, e então atribuí-las aos membros do time.
 
-#### Desenvolvimento
+#### Descrição
 Sobre as issues, as duplas mudaram um pouco e o time tentou uma mecânica de cada pessoa ter uma ou duas duplas diferentes. Sendo assim, de acordo com as issues:
 - Matheus e Ivan fizeram as alterações finais no protótipo e adicionaram todas as páginas pendentes. O mesmo ainda não foi aceito pelos metacoaches que requisitaram mudanças a serem feitas.
 - Matheus e Saleh continuaram na issue de simplificação de marcador e conseguiram avançar a ponto de entender o real problema da issue. Entretanto, não conseguiram terminar a mesma pois descobriram que o problema persistia na biblioteca de criação de marcadores AR de um dos metacoaches, o que dificultou o trabalho.
