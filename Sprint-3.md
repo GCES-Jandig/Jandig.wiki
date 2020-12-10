@@ -4,6 +4,8 @@
 |---|---|---|---|
 | 12/11  | 1.0  | Criação da página e adição da tabela de sprint review  | Shayane Alcântara|
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
+| 10/12| 1.2 | Arrumando formatação |Matheus Blanco|
+
 
 # Review da Sprint 3
 
@@ -30,8 +32,11 @@
 
 ## Ata: 
 ### Relatos da Sprint Review
+
+#### Planning
 - Para essa sprint as duplas continuaram as mesmas da sprint passada. Por termos nos acostumado mais com as datas de começo e fim das sprints, a equipe pode pegar mais issues e issues mais complicadas. Ao final dessa sprint obtivemos duas dívidas técnicas, sendo uma na criação do protótipo de alta fidelidade e a outra na issue de simplificação de upload de marcador, que demonstrou ser de alta dificuldade (inclusive pelos metacoaches que não obtiveram sucesso com tal). 
 
+#### Review
 - Emanuel e Victor ficaram com a finalização da Issue de documento de arquitetura, o qual sofreu algumas alterações de acordo com os feedbacks enviados pelos metacoaches. A issue foi finalizadas. Em relação à issue de protótipo, conseguiram avançar mais e criaram mais algumas páginas e a identidade visual geral da nova proposta de aplicativo. Relataram dificuldades com horários, já que os mesmos possuíam horários livres muito diferentes, fato que dificultou o trabalho e permitiu o pareamento apenas em poucos dias.
 
 - Ivan e Shayane pegaram issues relativas ao trabalho da sprint anterior. Os botões de edit e delete estavam configurados de maneira a não aparecerem da maneira esperada, lado a lado, e ao invés estavam um em cima do outro. Essa foi uma issue notada pela equipe. Também trabalharam na issue de arrumar o request de deleção de um objeto, marcador ou artwork, onde os mesmos não estavam sendo apagados quando se apertava o botão apropriado. Outra issue notada pela equipe. Tiveram dificuldades de tempo por conta de atividades de outras matérias.
