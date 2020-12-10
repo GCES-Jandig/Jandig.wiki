@@ -1,3 +1,7 @@
+# Aviso prévio
+
+Este e outros documentos foram criados em inglês para estarem em conformidade com os padrões e os pedidos dos metacoaches e do repositório original.
+
 # 1. Introduction
 
 This vision document aims to present the project in its context of existence, as well as an overview of some aspects of the product in order to understand its objectives, opportunities, problems that it aims to solve and other related issues.
