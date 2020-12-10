@@ -1,18 +1,18 @@
-#Aviso prévio
+# Aviso prévio
 
 Este e outros documentos foram criados em inglês para estarem em conformidade com os padrões e os pedidos dos metacoaches e do repositório original.
 
-## Introduction 
+# Introduction 
 
 This document provides a complete architectural overview of the Jandig ARte project. In it, you’ll find the goals and constraints of architecture, the use-case view, the logical view, among others.
 
 
-### Scope 
+## Scope 
 
 This document is extremely important for understanding the project as a whole, since architecture is the basis of all software. It is not only suitable for people who want to contribute to the project, but also so that the current team can remember and even change previous architectural decisions.
 
 
-### Definitions, Acronyms, and Abbreviations
+## Definitions, Acronyms, and Abbreviations
 
 - **SAD:** Software Architecture Document
 - **App:** Application
@@ -20,7 +20,7 @@ This document is extremely important for understanding the project as a whole, s
 - **PWA:** Progressive Web App
 
 
-### References
+## References
 
  - [Jandig ARte's Wiki](https://github.com/memeLab/Jandig/wiki/Jandig-ARte-architecture)
  - [CSUN's Software Architecture Document Template](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjX4638opzsAhXlHrkGHfRtDwkQFjALegQIARAC&url=https%3A%2F%2Fprojects.cecs.pdx.edu%2Fattachments%2Fdownload%2F3180%2FSoftware_Architecture_Document_SF.docx&usg=AOvVaw0aIZsfpWJeIJ52HMgh7nXx)
@@ -28,7 +28,7 @@ This document is extremely important for understanding the project as a whole, s
  - [Documento de Arquitetura de Software RDI-AEE](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiE78LEr5zsAhV7GLkGHSWyAVMQFjAAegQIBRAC&url=http%3A%2F%2Frepositorio.aee.edu.br%2Fbitstream%2Faee%2F1106%2F3%2FTCC2_2018_2_GabrielLeiteDias_MatheusLimadeAlbuquerque_Apendice2.pdf&usg=AOvVaw2wXEOkYpBHmN32ChHHDgOh)
 - [The Django Book: Django's Structure](https://djangobook.com/mdj2-django-structure/)
 
-### Overview
+## Overview
 
 In order to explain Jandig ARte's architecture from different points of views, here's an approach of the next topics:
 
@@ -38,7 +38,7 @@ In order to explain Jandig ARte's architecture from different points of views, h
 - **Logical View:** the internal organization of code, its packages, layers and classes.
 
 
-## Architectural Representation
+# Architectural Representation
 
 Project's main programming language is Python, through Django framework. Django uses an exclusive architecture called **MTV (Model-Template-View)**, in which **Model** represents the data layer, **Template** represents user's interface and **View** acts as an intermediary layer between them:
 
@@ -47,7 +47,7 @@ Project's main programming language is Python, through Django framework. Django 
 Jandig ARte is a **Progressive Web App (PWA)**, which means it is an web app that has a similar use to a native mobile app. It uses **PostgreSQL** as database.
 
 
-## Architectural Goals and Constraints
+# Architectural Goals and Constraints
 
 Jandig was created for providing a low-cost and easy-to-use augmented reality experience to artists and art contemplators. That said, the software must be:
 
@@ -59,15 +59,15 @@ Jandig was created for providing a low-cost and easy-to-use augmented reality ex
 - Open Source, so community can work together for making it awesome!
 
 
-## Use-Case View
-### Account Access and Management
+# Use-Case View
+## Account Access and Management
 
 The diagram below shows how account access and management is done, with users and system as actors. Please note that Visitor is an user that hasn't log in the app.
 
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-user.png)
 
 
-### Artist Role
+## Artist Role
 
 The following diagram shows the application's features focused on the Artist's role.
 
@@ -75,34 +75,34 @@ The following diagram shows the application's features focused on the Artist's r
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-artist.png)
 
 
-### Other Features
+## Other Features
 
 Below are shown some other interesting features from Jandig ARte:
 
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/use-case-diagram-features.png)
 
 
-## Logical View
-### Overview
+# Logical View
+## Overview
 
 Since the software is Django-based, it contains projects, apps and layers. in Jandig ARte case, we have two main apps: "core" and "users".
  
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/package-diagram-logical-view.png)    
  
  
-### Architecturally Significant Design Packages
+## Architecturally Significant Design Packages
 
-#### "Profile" Class Diagram
+### "Profile" Class Diagram
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-profile.png)
 
-#### "Marker" Class Diagram
+### "Marker" Class Diagram
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-marker.png)
 
-#### "Artwork" Class Diagram
+### "Artwork" Class Diagram
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-artwork.png)
 
-#### "Object" Class Diagram
+### "Object" Class Diagram
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-object.png)
 
-#### "Exhibit" Class Diagram
+### "Exhibit" Class Diagram
 ![](https://github.com/memeLab/Jandig/blob/develop/docs/images/class-diagram-exhibit.png)
