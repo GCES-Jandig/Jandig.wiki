@@ -1,3 +1,8 @@
+# Histórico de revisão
+|Data|Versão|Descrição|Autor|
+|---|---|---|---|
+| 10/12  | 1.0  | Criação da página  | Matheus Blanco |
+
 # Aviso prévio
 
 Este e outros documentos foram criados em inglês para estarem em conformidade com os padrões e os pedidos dos metacoaches e do repositório original.
