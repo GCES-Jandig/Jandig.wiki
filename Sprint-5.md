@@ -6,6 +6,7 @@
 | 07/12  | 1.2  | Detalhamento sobre a parte de refatoração do Saleh Kader  | Saleh Kader |
 | 07/12  | 1.3  | Adição das justificativas e partes do código alteradas    | Shayane Alcântara |
 | 08/12  | 1.4  | Adição das justificativas e partes do código alteradas nas issues de clean e solid    | Ivan Dobbin |
+|10/12|1.5| Ajustando a formatação| Matheus Blanco|
 
 # Review da Sprint 5
 
@@ -34,6 +35,13 @@
 
 ## Ata
 ### Relatos da Sprint review:
+#### Planning
+- Para essa sprint foram priorizadas issues de CleanCode e SOLID, algumas delas requisitadas pelos metacoaches. O planning desta sprint foi reajustado após a aula seguinte da matéria, quando descobrimos que na verdade era para ser um trabalho individual e não de pareamento, como pensávamos anteriormente. 
+- Assim, a Shayane e o Emanuel, que já estavam trabalhando em suas issues decidiram continuar com elas, sendo que as mesmas se encaixavam nos parâmetros pedidos pelos professores, e deveriam achar mais uma issue que fosse de CleanCode ou SOLID, dependendo do assunto que a anterior cobrisse. 
+- O resto do grupo deveria ir atrás de suas issues de CleanCode e SOLID.
+
+#### Review
+
 - Após a Review, Emanuel citou os problemas que encontrou enquanto trabalhava na issue #353 (Structure "core" and "users" apps semantically) e solicitou que continuasse trabalhando na issue durante a Sprint de dívidas técnicas, porém com alguém que entendesse bem do código. Foi sugerido pelo Victor o Saleh, mas lembrou que ele já estaria com uma issue complicada nessa Sprint. Em contrapartida, Saleh sugeriu um super pareamento para essa issue, a qual o time concordou, e Ivan também optou por parear com Saleh em suas outras 2 issues.
 
 - Foi relatado que Emanuel estava pareando com o Blanco para a issue de estruturação das models. Entretanto, foi decidido pelos dois que o Emanuel continuaria com essa issue sozinho, por ter trabalhado e se esforçado mais nela, a fim de facilitar sua contabilizaçao de commits. O Blanco, no caso, foi atrás de suas próprias issues de CleanCode e SOLID.
