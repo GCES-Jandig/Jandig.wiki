@@ -41,19 +41,12 @@
 - O resto do grupo deveria ir atrás de suas issues de CleanCode e SOLID.
 
 #### Review
+Das 9 issues escolhidas pela equipe, 3 delas ficaram como dívida técnica, não foram finalizadas em termos de funcionamento. Apesar de não ser necessário as issues serem aceitas e merjadas, criamos pull requests no repositório principal. Nenhum foi aceito, no entanto.
 
-- Após a Review, Emanuel citou os problemas que encontrou enquanto trabalhava na issue #353 (Structure "core" and "users" apps semantically) e solicitou que continuasse trabalhando na issue durante a Sprint de dívidas técnicas, porém com alguém que entendesse bem do código. Foi sugerido pelo Victor o Saleh, mas lembrou que ele já estaria com uma issue complicada nessa Sprint. Em contrapartida, Saleh sugeriu um super pareamento para essa issue, a qual o time concordou, e Ivan também optou por parear com Saleh em suas outras 2 issues.
 
-- Foi relatado que Emanuel estava pareando com o Blanco para a issue de estruturação das models. Entretanto, foi decidido pelos dois que o Emanuel continuaria com essa issue sozinho, por ter trabalhado e se esforçado mais nela, a fim de facilitar sua contabilizaçao de commits. O Blanco, no caso, foi atrás de suas próprias issues de CleanCode e SOLID.
+## Pelo fato de ter sido uma sprint mais individual, cada membro do grupo relatou seu progresso com suas issues de CleanCode e SOLID nos textos abaixo:
 
-- Blanco não pôde participar, mas solicitou antecipadamente a issue do Protótipo de Alta Fidelidade.
-
-- Victor e Shayane decidiram criar uma issue para resolver um problema grave encontrado enquanto trabalhavam na issue da escala.
-- Victor também deve trabalhar na construção de um Wiki bem documentada para a nossa apresentação final.
-
-- Pelo fato de ter sido uma sprint mais individual, cada membro do grupo relatou seu progresso com suas issues de CleanCode e SOLID nos textos abaixo:
-
-## Descrições de Trabalhos Individuais de CleanCode/SOLID
+### Descrições de Trabalhos Individuais de CleanCode/SOLID
 
 ### Emanuel Holanda
 ![foto antes da mudança na model](https://user-images.githubusercontent.com/31634620/101412939-317cb780-38c2-11eb-9542-ea66f09199f1.png)
