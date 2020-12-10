@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 06/10  | 1.0  | Criação da página e adição da tabela de sprint review  | Victor Gomide  |
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
+| 10/12| 1.3 | Arrumando formatação |Matheus Blanco|
 
 # Review da Sprint 2
 
@@ -29,13 +30,19 @@
 
 ## Ata: 
 ### Relatos da Sprint Review
+
+#### Planning
+- Ivan sugeriu que criássemos um Protótipo de Alta Fidelidade para entender como a usabilidade do software pode melhorar. Blanco sugeriu uma issue existente, referente à pesquisa de exibições por nome no app. Além disso olhamos juntos algumas issues sugeridas pelos meta-coaches na nossa conversa via Teams e optamos por pegar menos issues nessa Sprint devido ao tempo reduzido (apenas 10 dias, para que nos adaptemos ao fluxo da disciplina).
 - Durante a reunião tivemos uma discussão sobre a importância do Roadmap para o planejamento a curto e longo prazo, e sobre como podemos implementá-lo. Como sugestão de avanço neste sentido Saleh comentou que:
 1. Solicitemos aos meta-coaches que criem um esboço de Roadmap para nós;
 2. Criemos um template de Roadmap no Miro, para que possamos elaborá-lo em tempo real;
 3. Usemos o Roadmap enviado pelos metacoaches para montar o nosso próprio.
 - Também discutimos sobre dias e horários das nossas reuniões, e decidimos que na semana seguinte realizariamos a weekly segunda-feira a noite pois os professores pretendem usar todo o horário da aula. Entretanto, a partir da semana seguinte, tentariamos realizá-las sempre no horário da aula, e, caso não seja possível, na noite seguinte à aula.
+- Algumas duplas foram mudadas para a sprint, entretanto outras continuaram as mesmas. 
 
-- Algumas duplas foram mudadas durante a sprint, entretanto outras continuaram as mesmas. Victor e Emanuel pegaram a sugestão do Ivan de se fazer o protótipo de alta fidelidade e trabalharam nesta issue. Por ser uma issue extensa e que necessita da aprovação total dos meta coaches, não foi terminada, entretanto algumas páginas foram mandadas para review. Eles continuarão com essa dívida técnica para a sprint seguinte. 
+#### Review
+
+- Victor e Emanuel pegaram a sugestão do Ivan de se fazer o protótipo de alta fidelidade e trabalharam nesta issue. Por ser uma issue extensa e que necessita da aprovação total dos meta coaches, não foi terminada, entretanto algumas páginas foram mandadas para review. Eles continuarão com essa dívida técnica para a sprint seguinte. 
 
 - Ivan e Shayane pegaram a issue de botões de edição e preview de artworks não estarem funcionando. Foi uma das issues pedidas pelos metacoaches. Completaram a issue e relataram problemas de horários por provas e trabalhos de matérias. Para a sprint seguinte, separamos as issues que surgiram após o fechamento da issue que pegaram na Sprint anterior (Video edit, preview and delete buttons not showing).
 
