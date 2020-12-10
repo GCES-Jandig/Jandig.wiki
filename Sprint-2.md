@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 06/10  | 1.0  | Criação da página e adição da tabela de sprint review  | Victor Gomide  |
 | 06/12  | 1.1  | Adição de elementos detalhados sobre a sprint em questão  | Matheus Blanco  |
-| 10/12| 1.3 | Arrumando formatação |Matheus Blanco|
+| 10/12| 1.2 | Arrumando formatação |Matheus Blanco|
 
 # Review da Sprint 2
 
