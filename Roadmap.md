@@ -1,5 +1,10 @@
 # Roadmap
 
+## Histórico de revisão
+|Data|Versão|Descrição|Autor|
+|---|---|---|---|
+| 10/12  | 1.0  | Criação da página  | Matheus Blanco |
+
 ## Motivação
 
 Durante a sprint 3, o time se reuniu e discutiu a importância de se criar um roadmap de issues e features que seriam trabalhadas durante o semestre. Isso foi feito para que:
