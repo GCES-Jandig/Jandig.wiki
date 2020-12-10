@@ -1,5 +1,14 @@
 **Wiki do projeto Jandig ARte para a disciplina de Gerência de Configuração e Evolução de Software do curso de Engenharia de Software da Universidade de Brasília (UnB).**
 
+# Histórico de revisão
+|Data|Versão|Descrição|Autor|
+|---|---|---|---|
+| 05/10  | 1.0  | Criação da página  | Emanuel Holanda |
+|06/12|1.1|Adicionado texto descritivo| Matheus Blanco|
+|08/10|1.2|Adicionando contribuidores| Matheus Blanco|
+|10/12|1.3|Arrumando quadro de contribuidores |Matheus Blanco|
+
+
 # Introdução
 
 Esta wiki possui como objetivo documentar os avanços, dificuldades e relatos do time durante as sprints componentes do semestre de aulas na matéria. Cada aba de sprint possui uma tabela falando quais issues foram selecionadas pelo time e quais foram seus status ao final de cada sprint. 
